@@ -1,4 +1,5 @@
 import { useState } from "react";
+import logo from "../assets/logo-parmasoft.png";
 
 function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -6,13 +7,12 @@ function Header() {
   return (
     <header>
       <div className="container">
-        <img
-          src="/src/assets/logo-parmasoft.png"
-          alt="ParmaSoft Soluções Tecnológicas"
-          className="logo"
-        />
+        <h2 style={{ color: "white" }}>ParmaSoft</h2>
 
-        <div className="menu-toggle" onClick={() => setMenuOpen(!menuOpen)}>
+        <div
+          className="menu-toggle"
+          onClick={() => setMenuOpen(!menuOpen)}
+        >
           ☰
         </div>
 
